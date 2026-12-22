@@ -75,3 +75,9 @@ This project demonstrates an end-to-end data analytics workflow, combining SQL-b
 
 **Domain:** E-Commerce Analytics  
 **Technologies:** PostgreSQL | SQL | Python | Power BI | DAX
+
+---
+
+## Power BI Dashboard
+
+[Download the Interactive Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1PdYBEpd9EYWMTj3x6MoktOPCzp0BDHD9/view?usp=sharing)
